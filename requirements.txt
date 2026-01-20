@@ -1,0 +1,8 @@
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-core==0.2.40
+langchain-text-splitters
+faiss-cpu
+numpy<2.0
+dateparser
+tqdm
